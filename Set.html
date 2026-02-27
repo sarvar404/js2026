@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sets</title>
+</head>
+<body>
+    <h1>Sets in JavaScript</h1>
+</body>
+</html>
+<script>
+    let arr = [1, 2, 3, 4, 5, 5, 6];
+    let mySet = new Set(arr);
+    console.log(mySet); // Output: Set(6) {1, 2, 3, 4, 5, 6}
+    // without sets
+
+    let uniqueArr = [];
+    for (let i = 0; i < arr.length; i++) {
+        if (!uniqueArr.includes(arr[i])) {
+            uniqueArr.push(arr[i]);
+        }
+    }
+    console.log(uniqueArr); // Output: [1, 2, 3, 4, 5, 6]
+</script>
